@@ -212,8 +212,8 @@
   </script>
 
   <!-- Stylesheets -->
-  <script type="module" crossorigin src="/assets/index-R7TVNQUy.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/index-DOIPwE3u.css">
+  <script type="module" crossorigin src="/assets/index-C1RF_qtl.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-CIR46sVX.css">
 </head>
 <body>
   <div id="app">
@@ -224,8 +224,15 @@
       data-i18n-attr="aria-label:ui.navigation"
     >
       <canvas id="matrix-rain" class="matrix-rain" aria-hidden="true"></canvas>
+      <!-- Drawn, not typed: a ">>" in text took each device's own monospace
+           font (Consolas, Droid Sans Mono, Courier) and looked different on
+           every one. -->
       <div class="drawer-hint" aria-hidden="true">
-        <span>&gt;&gt;</span>
+        <span>
+          <svg class="drawer-hint-icon" viewBox="0 0 14 12" focusable="false">
+            <path d="M1.6 1.6 6 6l-4.4 4.4M7.2 1.6 11.6 6l-4.4 4.4" />
+          </svg>
+        </span>
       </div>
 
       <div class="drawer-edge" aria-hidden="true"></div>
